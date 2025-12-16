@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: purple;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgb(10, 30, 187);
+    color: white;
+    padding: 35px 0;
+}
+  
+.kahoot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.user-info {
+    font-size: 18px;
+
+}
+
+.logo h2 a {
+    color: white;
+    font-size: 28px;
+}
+
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form h1 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    padding: 40px;
+    gap: 30px;
+}
+
+.form input {
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.form input:focus {
+    outline: none;
+    border-color: #0d328a;
+    box-shadow: 0 0 5px rgba(13, 50, 138, 0.3);
+}
+
+.form button {
+    padding: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.form button:hover {
+    background-color: rgb(3, 3, 50);
+}
+
+
+@media(max-width:600px) {
+
+    #join-form{
+        width: 100%;
+    }
+}
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="kahoot">
+                                <div class="logo">
+                    <h2>Welcome Kahoot</h2>
+                </div>
+                <div id="userInfo" class="user-info">Ism Familiya | Ball: 0</div>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="quiz-container">
+        <div class="question-box">
+            <h2>5-savol</h2>
+            <p>Python fronend dasturlash turiga kiradimi yoki beckendga kiradimi?</p>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q5_a" name="question5" value="A">
+                    <label for="q5_a">A) beckend</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q5_b" name="question5" value="B">
+                    <label for="q5_b">B) Frontend</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q5_c" name="question5" value="C">
+                    <label for="q5_c">C) python dasturlash uchun ishlatilmaydi</label>
+                </div>
+            </div>
+            
+            <button class="next-btn" onclick="tekshir('A', 'result.html', 'question5')">Natijani ko'rish</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

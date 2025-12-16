@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="kahoot">
+                                <div class="logo">
+                    <h2>Welcome Kahoot</h2>
+                </div>
+                <div id="userInfo" class="user-info">Ism Familiya | Ball: 0</div>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="quiz-container">
+        <div class="question-box">
+            <h2>3-savol</h2>
+            <p>htmlda cssga qanday ulaniladi ?</p>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="radio" id="q3_a" name="question3" value="A">
+                    <label for="q3_a">A) a href</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q3_b" name="question3" value="B">
+                    <label for="q3_b">B) link:css</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="q3_c" name="question3" value="C">
+                    <label for="q3_c">C) https</label>
+                </div>
+            </div>
+            
+            <button class="next-btn" onclick="tekshir('B', 'test4.html', 'question3')">Keyingi savol</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
